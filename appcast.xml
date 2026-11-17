@@ -3,6 +3,15 @@
   <channel>
     <title>Klear</title>
     <item>
+      <title>Klear 0.2.3</title>
+      <pubDate>Mon, 16 Nov 2026 23:29:30 -0600</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Pressing Stop on a call&#x27;s transcription now sticks. It used to pop back up mid-call after a mute toggle or a few minutes of just listening, and re-transcribe the same call.</li><li>Slack huddles still re-arm detection after five quiet minutes, because Slack keeps its audio streams open even when idle — so a later huddle is still caught.</li></ul>]]></description>
+      <enclosure url="https://github.com/jackkeller/klear-releases/releases/download/v0.2.3/Klear-0.2.3.dmg" type="application/octet-stream" sparkle:edSignature="aTaNXTNi1dhf9FimrR/epE59yGI9HcvoZX9xmTkBxqznVGCebXOgFRXhaxl5B5OiMuvwK0uMXh1KNanwyrB8Dg==" length="57749420"/>
+    </item>
+    <item>
       <title>Klear 0.2.2</title>
       <pubDate>Wed, 11 Nov 2026 22:41:09 -0600</pubDate>
       <sparkle:version>4</sparkle:version>
