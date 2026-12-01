@@ -3,6 +3,15 @@
   <channel>
     <title>Klear</title>
     <item>
+      <title>Klear 0.2.4</title>
+      <pubDate>Mon, 30 Nov 2026 20:39:52 -0600</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Turning Klear off no longer mutes you. Klear Mic now passes your raw mic through, so calls still hear you — off just skips the noise removal and voice effects.</li><li>While off, the popover says &quot;Off · calls hear your raw mic&quot; and the menu bar icon dims, so you can tell passthrough from live processing at a glance.</li></ul>]]></description>
+      <enclosure url="https://github.com/jackkeller/klear-releases/releases/download/v0.2.4/Klear-0.2.4.dmg" type="application/octet-stream" sparkle:edSignature="E4XyGzVTsWX5r/LbWojxhFrmXZzs0nQiv3YGsTrb96fpY6pTRcAFJJ/5kCtN/yvFxXhlNCDLa1AY4YeOMZg0Cw==" length="57749052"/>
+    </item>
+    <item>
       <title>Klear 0.2.3</title>
       <pubDate>Mon, 16 Nov 2026 23:29:30 -0600</pubDate>
       <sparkle:version>5</sparkle:version>
